@@ -2232,6 +2232,17 @@
       "msg_ids": [],
       "caption_posted": false,
       "scheduled_alerts": {}
+    },
+    "2026-12-02": {
+      "msg_ids": [
+        3048,
+        3049
+      ],
+      "caption_posted": true,
+      "scheduled_alerts": {
+        "3048": "past",
+        "3049": "2026-12-02T11:45:00+00:00"
+      }
     }
   }
 }
