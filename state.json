@@ -2388,6 +2388,11 @@
       "msg_ids": [],
       "caption_posted": false,
       "scheduled_alerts": {}
+    },
+    "2027-01-01": {
+      "msg_ids": [],
+      "caption_posted": false,
+      "scheduled_alerts": {}
     }
   }
 }
