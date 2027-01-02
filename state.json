@@ -2393,6 +2393,11 @@
       "msg_ids": [],
       "caption_posted": false,
       "scheduled_alerts": {}
+    },
+    "2027-01-02": {
+      "msg_ids": [],
+      "caption_posted": false,
+      "scheduled_alerts": {}
     }
   }
 }
